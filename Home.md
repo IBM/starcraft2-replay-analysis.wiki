@@ -24,10 +24,10 @@ The intended audience for this journey is application developers who need to eff
 
 ![](https://github.com/IBM/starcraft2-replay-analysis/blob/master/doc/source/images/architecture.png)
 
-1. The developer loads the provided notebook, 1b which is run on a PowerAI system.
-2. As the notebook is run, data is used from the "New York Times" and "Market Data".
-3. The notebook also uses Watson Tone Analyzer.
-4. Lastly, the notebook uses TensorFlow and Machine Learning to develop models and predictions.
+1. The developer loads and runs the provided notebook on IBM's Data Science Experience platform.
+2. Starcraft II replays are loaded into Bluemix's Object Storage.
+3. The notebook analyzes the replays, pulling them from Bluemix's Object Storage.
+4. Lastly, the notebook uses a Cloudant NoSQL DB to store results and analysis.
 
 ## Included components
 
