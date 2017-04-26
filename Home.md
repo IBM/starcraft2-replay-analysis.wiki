@@ -2,7 +2,7 @@
 
 Built for developers familiar with Starcraft II that are looking to find interesting insights in replay analytics.
 
-By Rich Hagarty, Scott D'Angelo
+By Mark Sturdevant
 
 ## Intro
 
