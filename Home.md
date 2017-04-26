@@ -1,25 +1,28 @@
 # Starcraft II Replay Analysis
 
-Built for developers familiar with IBM Power systems that are looking to leverage IBM's new PowerAI offering for machine learning.
+Built for developers familiar with Starcraft II that are looking to find interesting insights in replay analytics.
 
 By Rich Hagarty, Scott D'Angelo
 
 ## Intro
 
-In this developer journey we will use a Jupyter notebook to showcase an example of machine learning with time series on IBM Power8 systems. The notebook will focus on evalulating the predictability of future financial market values in the "renewable energy" sector by examining related markets and sentiment detected in New York Times news articles.
+In this developer journey we will use Jupyter notebooks to analyze StarCraft II replays and extract interesting insights.
 
 When the reader has completed this journey, they will understand how to:
 
-* Extract and format structured data from various external sources.
-* Extract and format unstructured data and use IBM Watson cognitive services to data sentiment.
-* Build and train Neural Networks.
-* Display and share results in Jupyter notebooks.
+* Create and run a Jupyter notebook in DSX.
+* Use DSX Object Storage to access a replay file.
+* Use sc2reader to load a replay into a Python object.
+* Examine some of the basic replay information in the result.
+* Parse the contest details into a usable object.
+* Visualize the contest with Bokey graphics.
+* Store the processed replay in Cloudant.
 
 The intended audience for this journey is application developers who need to efficiently build powerful deep learning applications, but who may not have an abundance of time or data science experience.
 
 ## Flow
 
-![](https://github.com/IBM/powerai-notebook/blob/master/doc/source/images/architecture.png)
+![](https://github.com/IBM/starcraft2-replay-analysis/blob/master/doc/source/images/architecture.png)
 
 1. The developer loads the provided notebook, 1b which is run on a PowerAI system.
 2. As the notebook is run, data is used from the "New York Times" and "Market Data".
@@ -28,16 +31,14 @@ The intended audience for this journey is application developers who need to eff
 
 ## Included components
 
-* [IBM Watson Natural Language Understanding](https://www.ibm.com/watson/developercloud/natural-language-understanding.html): A Bluemix service that can analyze text to extract meta-data from content such as concepts, entities, keywords, categories, sentiment, emotion, relations, semantic roles, using natural language understanding.
+* [IBM Data Science Experience](https://www.ibm.com/bs-en/marketplace/data-science-experience): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
-* [IBM Power AI](https://www.ibm.com/ms-en/marketplace/deep-learning-platform): A software platform that includes the most popular machine learning frameworks with IBM Power Systems.
+* [Cloudant NoSQL DB](https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db/?cm_sp=dw-bluemix-_-code-_-devcenter): Cloudant NoSQL DB is a fully managed data layer designed for modern web and mobile applications that leverages a flexible JSON schema.
 
-* [IBM Power Systems](https://www-03.ibm.com/systems/power/): IBM Power Systems is IBM's Power Architecture-based server line, built with open technologies and designed for mission-critical applications.
-
-* [Nimbix Cloud Computing Platform](https://www.nimbix.net/): An HPC & Cloud Supercomputing platform enabling engineers, scientists & developers, to build, compute, analyze, and scale simulations in the cloud
+* [Bluemix Object Storage](https://console.ng.bluemix.net/catalog/services/object-storage/?cm_sp=dw-bluemix-_-code-_-devcenter): A Bluemix service that provides an unstructured cloud data store to build and deliver cost effective apps and services with high reliability and fast speed to market.
 
 ## Featured technologies
 
 * [Data Science](https://medium.com/ibm-data-science-experience): An open-source web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text.
 
-* [Tensorflow](https://www.tensorflow.org/): An open source software library for numerical computation using data flow graphs.
+* [sc2reader](http://sc2reader.readthedocs.io/en/latest/): A python library that extracts data from various [Starcraft II](http://us.battle.net/sc2/en/) resources to power tools and services for the SC2 community.
