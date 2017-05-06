@@ -4,6 +4,10 @@ Built for developers familiar with Starcraft II that are looking to find interes
 
 By Mark Sturdevant
 
+### Code: https://github.com/IBM/starcraft2-replay-analysis
+
+### Video: https://www.youtube.com/watch?v=iKToQpJZIL0&t=920s
+
 ## Intro
 
 In this developer journey we will use Jupyter notebooks to analyze StarCraft II replays and extract interesting insights.
