@@ -45,3 +45,12 @@ The intended audience for this journey is application developers who need to eff
 * [sc2reader](http://sc2reader.readthedocs.io/en/latest/): A python library that extracts data from various [Starcraft II](http://us.battle.net/sc2/en/) resources to power tools and services for the SC2 community.
 
 * [Bokeh](http://bokeh.pydata.org/): Bokeh is a Python interactive visualization library. It provides novel graphics with high-performance interactivity over very large or streaming datasets.
+
+
+# Blog
+
+It comes with no surprise that studies show that more than 70% of American households [play video games](http://www.joystickdivision.com/2011/07/72_percent_of_american_househo.php). Even more, there are 1.8 billion gamers [around the world](http://www.theesa.com/wp-content/uploads/2015/04/ESA-Essential-Facts-2015.pdf). While it’s hard to explain their appeal, it has been argued that video games fill a human void that our world is unable to satisfy: they reward us in ways that reality does not. 
+
+Since we live in a data-driven world (in addition to a world filled with gamers), IBM is excited to share our latest developer journey that allows you to analyze and visualize YOUR Starcraft 2 replays using IBM’s Data Science Experience. Starcraft 2 is a real-time strategy video game that is reported to have over 240k active players worldwide in April 2017, and at any given time can have up to 60k active players. 
+
+Get started with our (Starcraft II Replay Analytics Journey)[https://github.com/IBM/starcraft-replay-analytics] today. You’ll find code, step-by-step instructions, architecture diagrams, and more!
