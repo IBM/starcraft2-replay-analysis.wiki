@@ -48,6 +48,8 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog
 
+(available at: https://developer.ibm.com/code/?p=3035&preview=true)
+
 It comes with no surprise that studies show that more than 70% of American households [play video games](http://www.joystickdivision.com/2011/07/72_percent_of_american_househo.php). Even more, there are 1.8 billion gamers [around the world](http://www.theesa.com/wp-content/uploads/2015/04/ESA-Essential-Facts-2015.pdf). While it’s hard to explain their appeal, it has been argued that video games fill a human void that our world is unable to satisfy: they reward us in ways that reality does not. 
 
 Since we live in a data-driven world (in addition to a world filled with gamers), IBM is excited to share our latest developer journey that allows you to analyze and visualize YOUR Starcraft 2 replays using IBM’s Data Science Experience. Starcraft 2 is a real-time strategy video game that is reported to have over 240k active players worldwide in April 2017, and at any given time can have up to 60k active players. 
