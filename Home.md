@@ -2,7 +2,7 @@
 
 # Analyze and create data visualizations for Starcraft2 Replays
 
-Built for developers familiar with Starcraft II that are looking to find interesting insights in replay analytics, and for professional players looking to improve their gameplay.
+Built for developers familiar with Starcraft 2 that are looking to find interesting insights in replay analytics, and for professional players looking to improve their gameplay.
 
 By Mark Sturdevant
 
@@ -30,7 +30,7 @@ When the reader has completed this journey, they will understand how to:
 ![](https://github.com/IBM/starcraft2-replay-analysis/blob/master/doc/source/images/architecture.png)
 
 1. The developer loads the provided notebook on IBM's Data Science Experience platform.
-2. Starcraft II replays are loaded into Bluemix's Object Storage.
+2. Starcraft 2 replays are loaded into Bluemix's Object Storage.
 3. The notebook analyzes the replays, pulling them from Bluemix's Object Storage.
 4. Lastly, the notebook uses a Cloudant NoSQL DB to store results and analysis.
 
@@ -52,11 +52,11 @@ It comes with no surprise that studies show that more than 70% of American house
 
 Since we live in a data-driven world (in addition to a world filled with gamers), IBM is excited to share our latest developer journey that allows you to analyze and visualize YOUR Starcraft 2 replays using IBM’s Data Science Experience. Starcraft 2 is a real-time strategy video game that is reported to have over 240k active players worldwide in April 2017, and at any given time can have up to 60k active players. 
 
-Get started with our (Starcraft II Replay Analytics Journey)[https://github.com/IBM/starcraft-replay-analytics] today. You’ll find code, step-by-step instructions, architecture diagrams, and more!
+Get started with our [Starcraft 2 Replay Analytics Journey](https://github.com/IBM/starcraft-replay-analytics) today. You’ll find code, step-by-step instructions, architecture diagrams, and more!
 
 # Links
 
-* [sc2reader](http://sc2reader.readthedocs.io/en/latest/): A python library that extracts data from various [Starcraft II](http://us.battle.net/sc2/en/) resources to power tools and services for the SC2 community.
+* [sc2reader](http://sc2reader.readthedocs.io/en/latest/): A python library that extracts data from various Starcraft 2 resources to power tools and services for the SC2 community.
 
 * [Bokeh](http://bokeh.pydata.org/): Bokeh is a Python interactive visualization library. It provides novel graphics with high-performance interactivity over very large or streaming datasets.
 
