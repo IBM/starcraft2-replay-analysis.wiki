@@ -26,7 +26,7 @@ https://github.com/IBM/starcraft2-replay-analysis
 
 N/A
 
-* Video
+# Video
 
 https://www.youtube.com/watch?v=iKToQpJZIL0&t=920s
 
