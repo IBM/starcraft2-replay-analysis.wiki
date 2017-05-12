@@ -36,13 +36,13 @@ Starcraft 2 is a real-time strategy video game that has over 240k active players
 
 When the reader has completed this journey, they will understand how to:
 
-* Create and run a Jupyter notebook in IBM's Data Science Experience (DSX).
-* Use DSX Object Storage to access a replay file.
-* Use sc2reader to load a replay into a Python object.
-* Examine some of the basic replay information in the result.
-* Parse the contest details into a usable object.
-* Visualize the contest with Bokeh graphics.
-* Store the processed replay in Cloudant.
+* Create and run a Jupyter notebook in IBM's Data Science Experience (DSX)
+* Use DSX Object Storage to access a replay file
+* Use sc2reader to load a replay into a Python object
+* Examine some of the basic replay information in the result
+* Parse the contest details into a usable object
+* Visualize the contest with Bokeh graphics
+* Store the processed replay in Cloudant
 
 # Flow
 
