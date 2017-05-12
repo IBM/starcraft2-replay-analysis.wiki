@@ -10,7 +10,7 @@ Analyze and create data visualizations for Starcraft 2 Replays with IBM's Data S
 
 Cognitive
 
-## Introduction
+# Introduction
 
 Built for developers familiar with Starcraft 2 that are looking to find interesting insights in replay analytics, and for professional players looking to improve their gameplay. This journey will make use of IBM's Data Science Experience platform, teach the reader about in data visualizations with Jupyter Notebooks, and methods for analyzing Starcraft 2 data.
 
@@ -30,7 +30,7 @@ N/A
 
 https://www.youtube.com/watch?v=iKToQpJZIL0&t=920s
 
-# Intro
+# Overview
 
 Starcraft 2 is a real-time strategy video game that has over 240k active players worldwide, with numerous competitions worldwide. In this developer journey we will use Jupyter notebooks to analyze StarCraft 2 replays, create data visualizations based on player activity and extract interesting insights about the winner and loser of the match.
 
