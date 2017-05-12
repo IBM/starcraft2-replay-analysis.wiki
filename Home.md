@@ -1,12 +1,24 @@
-## Analyze Starcraft 2 Replays with Jupyter Notebooks
+# Short Name
 
-# Analyze and create data visualizations for Starcraft2 Replays
+Analyze Starcraft 2 Replays with Jupyter Notebooks
 
-Built for developers familiar with Starcraft 2 that are looking to find interesting insights in replay analytics, and for professional players looking to improve their gameplay.
+# Short Description
+
+Analyze and create data visualizations for Starcraft 2 Replays with IBM's Data Science Experience
+
+# Offering Type
+
+Cognitive
+
+## Introduction
+
+Built for developers familiar with Starcraft 2 that are looking to find interesting insights in replay analytics, and for professional players looking to improve their gameplay. This journey will make use of IBM's Data Science Experience platform, teach the reader about in data visualizations with Jupyter Notebooks, and methods for analyzing Starcraft 2 data.
+
+# Author
 
 By Mark Sturdevant
 
-## Links near the top
+## Links
 * Code: https://github.com/IBM/starcraft2-replay-analysis
 * Demo: N/A
 * Video: https://www.youtube.com/watch?v=iKToQpJZIL0&t=920s
@@ -25,7 +37,7 @@ When the reader has completed this journey, they will understand how to:
 * Visualize the contest with Bokeh graphics.
 * Store the processed replay in Cloudant.
 
-## Flow
+# Flow
 
 ![](https://github.com/IBM/starcraft2-replay-analysis/blob/master/doc/source/images/architecture.png)
 
@@ -34,7 +46,7 @@ When the reader has completed this journey, they will understand how to:
 3. The notebook analyzes the replays, pulling them from Bluemix's Object Storage.
 4. Lastly, the notebook uses a Cloudant NoSQL DB to store results and analysis.
 
-## Included components
+# Included components
 
 * [IBM Data Science Experience](https://www.ibm.com/bs-en/marketplace/data-science-experience): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
