@@ -18,12 +18,19 @@ Built for developers familiar with Starcraft 2 that are looking to find interest
 
 By Mark Sturdevant
 
-## Links
-* Code: https://github.com/IBM/starcraft2-replay-analysis
-* Demo: N/A
-* Video: https://www.youtube.com/watch?v=iKToQpJZIL0&t=920s
+# Code
 
-## Intro
+https://github.com/IBM/starcraft2-replay-analysis
+
+# Demo
+
+N/A
+
+* Video
+
+https://www.youtube.com/watch?v=iKToQpJZIL0&t=920s
+
+# Intro
 
 Starcraft 2 is a real-time strategy video game that has over 240k active players worldwide, with numerous competitions worldwide. In this developer journey we will use Jupyter notebooks to analyze StarCraft 2 replays, create data visualizations based on player activity and extract interesting insights about the winner and loser of the match.
 
@@ -54,7 +61,7 @@ When the reader has completed this journey, they will understand how to:
 
 * [Bluemix Object Storage](https://console.ng.bluemix.net/catalog/services/object-storage/?cm_sp=dw-bluemix-_-code-_-devcenter): A Bluemix service that provides an unstructured cloud data store to build and deliver cost effective apps and services with high reliability and fast speed to market.
 
-## Featured technologies
+# Featured technologies
 
 * [Jupyter Notebooks](http://jupyter.org/): An open-source web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text.
 
